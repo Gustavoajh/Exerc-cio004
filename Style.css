@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+h1 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    color: rgb(255, 255, 255);
+}
+
+h2 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+}
+p{
+    font-family: "Jomhuria", serif;
+    font-size: 30px;
+}
+
+header {
+    text-align: center;
+}
+
+.caixa1 {
+    background-color: rgb(87, 87, 187);
+    color: rgb(0, 0, 0);
+    width: 500px;
+    padding-left: 80px;
+    padding-top: 80px;
+    padding-right: 80px;
+    padding-bottom: 80px;
+    margin: 20px;
+    margin-left: 350px;
+    border-radius: 10px;
+}
+body{
+    background-image: url(https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1GUGTgi7diwlJlK2bQuD7d/1034c84cf28498b2baa56b4f55ef1dee/r6sx-heroBanner.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-size: 350%;
+}
+.link{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
